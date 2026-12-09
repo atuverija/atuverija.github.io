@@ -152,7 +152,7 @@ h3{font-family:"Lora",serif;font-weight:500;font-size:1.15rem;margin:26px 0 8px}
 .nav ul a{text-decoration:none}
 .nav ul a:hover{text-decoration:underline;text-underline-offset:6px}
 @media(max-width:900px){.nav ul{display:none}}
-.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:100px 24px 120px;overflow:hidden;isolation:isolate;background-image:url('img/sayo-110.jpg');background-size:135% auto;background-position:50% 100%;background-repeat:no-repeat;background-color:#3a2a20;animation:pan 16s ease-in-out infinite alternate}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:100px 24px 120px;overflow:hidden;isolation:isolate;background-image:url('img/sayo-110.jpg?v=2');background-size:135% auto;background-position:50% 100%;background-repeat:no-repeat;background-color:#3a2a20;animation:pan 16s ease-in-out infinite alternate}
 @keyframes pan{from{background-position:50% 100%}to{background-position:50% 12%}}
 @media(max-aspect-ratio:4/3){.hero{background-size:cover}}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.12) 50%,rgba(0,0,0,.32));z-index:-1}
@@ -420,6 +420,8 @@ html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 .gpanels .gp strong{font-family:"Lora",serif;font-weight:500;font-size:1.05rem;display:block;margin-bottom:4px}
 @media (max-width:520px){.gs svg{width:68px;height:68px;padding:10px}.gs span{font-size:.85rem}}
 .escwrap{text-align:center;margin:calc(-1 * clamp(60px,8vw,100px) + 20px) 0 clamp(54px,7vw,90px)}.escuchar{display:inline-flex;align-items:center;gap:8px;font:500 .82rem/1 Montserrat,sans-serif;letter-spacing:.02em;color:var(--teja);background:transparent;border:1px solid currentColor;border-radius:999px;padding:10px 18px;min-height:40px;cursor:pointer;transition:background .2s,color .2s}.escuchar:hover,.escuchar.on{background:var(--teja);color:#FFF8F1}.escuchar .ei{font-size:.75rem;width:1em;text-align:center}
+.lee{transition:background .6s,box-shadow .6s;border-radius:10px}.lee.leyendo{background:rgba(212,142,109,.16);box-shadow:0 0 0 8px rgba(212,142,109,.16)}.card .lee.leyendo{background:rgba(255,255,255,.16);box-shadow:0 0 0 8px rgba(255,255,255,.16)}
+.card .escuchar{background:#FAF6F1;color:#4A3428;border:none;box-shadow:0 4px 14px rgba(0,0,0,.18);font-weight:600}.card .escuchar:hover{background:#fff}.card .escuchar.on{background:#4A3428;color:#FAF6F1}
 
 /* iconos de grupos que invitan a pinchar (08-12, v2: latido) */
 .gs{position:relative}
@@ -635,11 +637,11 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <span class="eyebrow">Mi mirada</span>
         <h2>Una sexualidad consciente e integral</h2>
         <div class="rule"></div>
-        <p>La sexualidad es la energía creadora que impulsa la existencia y atraviesa cada experiencia cotidiana, desde una comida sabrosa o un amanecer hasta dar el pecho a un bebé o hacer el amor.</p>
-        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3"><span class="ei">▶</span> Escúchalo con mi voz</button></p>
+        <p class="lee">La sexualidad es la energía creadora que impulsa la existencia y atraviesa cada experiencia cotidiana, desde una comida sabrosa o un amanecer hasta dar el pecho a un bebé o hacer el amor.</p>
+        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3" data-marcas="2.2,22.5,45.7"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
         <details class="more"><summary>Leer más</summary><div class="inner">
-          <p>Por ideas y costumbres heredadas, muchas veces miramos el placer con culpa, miedo y vergüenza. Otras veces lo usamos para tapar vacíos y aliviar tensiones. Mi propuesta es reconciliarnos con él para vivir una sexualidad libre, madura y consciente, con conocimiento y corazón.</p>
-          <p>La inocencia es nuestra verdadera naturaleza: volver a conectar con la tierra, con los elementos y con todo lo vivo. Amplificar los sentidos para abrirnos al gozo, descubrir cada instante y ser salvajemente libres.</p>
+          <p class="lee">Por ideas y costumbres heredadas, muchas veces miramos el placer con culpa, miedo y vergüenza. Otras veces lo usamos para tapar vacíos y aliviar tensiones. Mi propuesta es reconciliarnos con él para vivir una sexualidad libre, madura y consciente, con conocimiento y corazón.</p>
+          <p class="lee">La inocencia es nuestra verdadera naturaleza: volver a conectar con la tierra, con los elementos y con todo lo vivo. Amplificar los sentidos para abrirnos al gozo, descubrir cada instante y ser salvajemente libres.</p>
         </div></details>
       </div>
     </div>
@@ -678,20 +680,20 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="card voz rv">
         <div class="anim" aria-hidden="true"><span></span><span></span><span></span><b></b></div>
         <h3>La voz</h3>
-        <p>La voz es vibración. Con el estrés, el sistema nervioso se acostumbra a vivir en tensión y a veces se colapsa. Esa tensión suele quedarse en la garganta, en la mandíbula… y también en la verija. <a href="https://pubmed.ncbi.nlm.nih.gov/38626037/" target="_blank" rel="noopener"><strong>Hay estudios que relacionan</strong></a> estas zonas: cuando una se aprieta, la otra también, y cuando soltamos una, la otra empieza a relajarse.</p>
-        <p>En las sesiones individuales y en los grupos no solo miramos lo que pensamos, lo que decimos y para qué lo decimos, sino también cómo lo decimos: el tono, el tempo y la presencia de la voz. Para ello, a veces uso el canto, los sonidos y la vibración, que ayudan a expresarnos y a relajar la garganta y la zona pélvica.</p>
-        <p>Cuando tu voz se libera, el placer también encuentra cómo expresarse.</p>
-        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3"><span class="ei">▶</span> Escúchalo con mi voz</button></p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3" data-marcas="2.3,33.5,62"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
+        <p class="lee">La voz es vibración. Con el estrés, el sistema nervioso se acostumbra a vivir en tensión y a veces se colapsa. Esa tensión suele quedarse en la garganta, en la mandíbula… y también en la verija. <a href="https://pubmed.ncbi.nlm.nih.gov/38626037/" target="_blank" rel="noopener"><strong>Hay estudios que relacionan</strong></a> estas zonas: cuando una se aprieta, la otra también, y cuando soltamos una, la otra empieza a relajarse.</p>
+        <p class="lee">En las sesiones individuales y en los grupos no solo miramos lo que pensamos, lo que decimos y para qué lo decimos, sino también cómo lo decimos: el tono, el tempo y la presencia de la voz. Para ello, a veces uso el canto, los sonidos y la vibración, que ayudan a expresarnos y a relajar la garganta y la zona pélvica.</p>
+        <p class="lee">Cuando tu voz se libera, el placer también encuentra cómo expresarse.</p>
       </div>
       <div class="card resp rv d1">
         <div class="anim" aria-hidden="true"><i></i></div>
         <h3>La respiración</h3>
-        <p>Respirar es la señal más pura de estar vivos: llega a nosotros al nacer y termina al morir. Es aliento y alimento, un anclaje que no solo te devuelve a la calma cuando hay tormenta, sino que te permite saborear la sencillez de simplemente sentirte respirar.</p>
-        <p>Recordarla y ponerle atención te ayuda a regular el sistema nervioso, sostener tus impulsos y traer paz. Aunque es un pilar básico para explorar la sexualidad con presencia, su valor acompaña cada paso de tu vida.</p>
-        <p>Te invito a usarla como instrumento diario para habitar tu cuerpo, liberar bloqueos y regresar a tu centro.</p>
-        <p>Prueba ahora, siguiendo el círculo:</p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3" data-marcas="1.7,28.1,55.4,65.6"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
+        <p class="lee">Respirar es la señal más pura de estar vivos: llega a nosotros al nacer y termina al morir. Es aliento y alimento, un anclaje que no solo te devuelve a la calma cuando hay tormenta, sino que te permite saborear la sencillez de simplemente sentirte respirar.</p>
+        <p class="lee">Recordarla y ponerle atención te ayuda a regular el sistema nervioso, sostener tus impulsos y traer paz. Aunque es un pilar básico para explorar la sexualidad con presencia, su valor acompaña cada paso de tu vida.</p>
+        <p class="lee">Te invito a usarla como instrumento diario para habitar tu cuerpo, liberar bloqueos y regresar a tu centro.</p>
+        <p class="lee">Prueba ahora, siguiendo el círculo:</p>
         <p class="say" id="say">Inhala…</p>
-        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3"><span class="ei">▶</span> Escúchalo con mi voz</button></p>
       </div>
     </div>
   </div>
@@ -858,11 +860,23 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
 
   document.querySelectorAll('a.ver-exp').forEach(function(a){a.addEventListener('click',function(e){var h=document.getElementById('experiencia');if(!h)return;e.preventDefault();var d=h.closest('details');if(d&&!d.open)d.open=true;setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+window.scrollY-110,behavior:'smooth'})},80)})});
 
-  (function(){var cur=null,btn=null;document.querySelectorAll('.escuchar').forEach(function(b){b.addEventListener('click',function(){
-    if(btn===b&&cur){if(cur.paused){cur.play();b.classList.add('on');b.querySelector('.ei').textContent='❚❚'}else{cur.pause();b.classList.remove('on');b.querySelector('.ei').textContent='▶'}return}
-    if(cur){cur.pause();if(btn){btn.classList.remove('on');btn.querySelector('.ei').textContent='▶'}}
-    cur=new Audio(b.dataset.audio);btn=b;cur.addEventListener('ended',function(){b.classList.remove('on');b.querySelector('.ei').textContent='▶';cur=null;btn=null});
-    var p=cur.play();if(p&&p.catch)p.catch(function(){});b.classList.add('on');b.querySelector('.ei').textContent='❚❚'})})})();
+  (function(){var cur=null,btn=null;
+    function st(b,m){b.classList.toggle('on',m==='play');b.querySelector('.ei').textContent=(m==='play'?'❚❚':'▶');b.querySelector('.et').textContent=(m==='play'?'Pausar':(m==='pause'?'Seguir escuchando':'Escúchalo con mi voz'))}
+    document.querySelectorAll('.escuchar').forEach(function(b){b.addEventListener('click',function(){
+    if(btn===b&&cur){if(cur.paused){cur.play();st(b,'play')}else{cur.pause();st(b,'pause')}return}
+    if(cur){cur.pause();if(btn){st(btn,'stop')}}
+    cur=new Audio(b.dataset.audio);btn=b;
+    (function(a,b){var box=b.closest('.card')||b.closest('.copy')||b.closest('section');var ps=box?[].slice.call(box.querySelectorAll('.lee')):[];var mk=(b.dataset.marcas||'').split(',').map(Number);
+      function clr(){ps.forEach(function(p){p.classList.remove('leyendo')})}
+      a.addEventListener('timeupdate',function(){var k=-1;for(var i=0;i<mk.length;i++){if(a.currentTime>=mk[i])k=i}
+        ps.forEach(function(p,i){var on=(i===k);if(on&&!p.classList.contains('leyendo')){var d=p.closest('details');if(d&&!d.open)d.open=true}p.classList.toggle('leyendo',on)})});
+      a.addEventListener('pause',clr);a.addEventListener('ended',clr)})(cur,b);cur.addEventListener('ended',function(){st(b,'stop');cur=null;btn=null});
+    var p=cur.play();if(p&&p.catch)p.catch(function(){});st(b,'play')})});
+    /* 09-12: si la persona baja (o sube) y la sección del audio sale de la pantalla, el audio se para */
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting&&btn&&cur&&!cur.paused&&e.target.contains(btn)){cur.pause();st(btn,'pause')}})},{threshold:0.15});
+      document.querySelectorAll('.escuchar').forEach(function(b){io.observe(b.closest('.card')||b.closest('.copy')||b.closest('section'))})}
+  })();
 </script>
 <script>
 (function(){var dds=document.querySelectorAll('.nav .dd');
