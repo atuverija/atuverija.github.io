@@ -421,6 +421,13 @@ html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 @media (max-width:520px){.gs svg{width:68px;height:68px;padding:10px}.gs span{font-size:.85rem}}
 .escwrap{text-align:center;margin:calc(-1 * clamp(60px,8vw,100px) + 20px) 0 clamp(54px,7vw,90px)}.escuchar{display:inline-flex;align-items:center;gap:8px;font:500 .82rem/1 Montserrat,sans-serif;letter-spacing:.02em;color:var(--teja);background:transparent;border:1px solid currentColor;border-radius:999px;padding:10px 18px;min-height:40px;cursor:pointer;transition:background .2s,color .2s}.escuchar:hover,.escuchar.on{background:var(--teja);color:#FFF8F1}.escuchar .ei{font-size:.75rem;width:1em;text-align:center}
 .lee{transition:background .6s,box-shadow .6s;border-radius:10px}.lee.leyendo{background:rgba(212,142,109,.16);box-shadow:0 0 0 8px rgba(212,142,109,.16)}.card .lee.leyendo{background:rgba(255,255,255,.16);box-shadow:0 0 0 8px rgba(255,255,255,.16)}
+.ver-cartel{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:zoom-in}
+.ver-cartel::after{content:" ⤢";font-size:.8em;opacity:.7}
+.visor{position:fixed;inset:0;z-index:100;background:rgba(30,20,15,.88);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.visor.abierto{display:flex}
+.visor img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.visor button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:none;background:#FAF6F1;color:#4A3428;font-size:1.4rem;cursor:pointer}
+.reiniciar{background:none;border:none;font:500 .82rem/1 Montserrat,sans-serif;color:var(--teja);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:10px 8px;margin-left:6px;min-height:40px}.card .reiniciar{color:#FAF6F1}
 .card .escuchar{background:#FAF6F1;color:#4A3428;border:none;box-shadow:0 4px 14px rgba(0,0,0,.18);font-weight:600}.card .escuchar:hover{background:#fff}.card .escuchar.on{background:#4A3428;color:#FAF6F1}
 
 /* iconos de grupos que invitan a pinchar (08-12, v2: latido) */
@@ -544,8 +551,8 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <details class="more"><summary>Leer más</summary><div class="inner">
           <h3>Mi formación</h3>
           <p>He estudiado educación sexual (máster) y me he formado en tantra, coaching emocional y coaching en análisis transaccional —donde trabajé también con herramientas de PNL y de Gestalt—, canto para el parto y la sexualidad, conciencia corporal y meditación.</p>
-          <p>Además, he creado <strong>Trance Vital</strong>: un trabajo que une los círculos, la meditación en movimiento (danza y arteterapia) y procesos terapéuticos como el recorrido por las etapas de la vida.</p>
-          <p>En mi camino personal también soy practicante del ritual del <a href="https://alpakamaska.com/temazcales/" target="_blank" rel="noopener">temazcal</a>, que forma parte de la cosmovisión mesoamericana.</p>
+          <p>Además, he creado <a href="img/cartel-trance-vital.jpg" class="ver-cartel" data-alt="Cartel de Trance Vital: danza libre, creatividad, 4 etapas vitales, sentidos, música DJ y entrega"><strong>Trance Vital</strong></a>: un trabajo que une los círculos, la meditación en movimiento (danza y arteterapia) y procesos terapéuticos como el recorrido por las etapas de la vida.</p>
+          <p>En mi camino personal también soy practicante del ritual del <a href="https://alpakamaska.com/temazcales/" target="_blank" rel="noopener"><strong>temazcal</strong></a>, que forma parte de la cosmovisión mesoamericana.</p>
           <h3>Cómo trabajo</h3>
           <p>Acompaño a la persona en cuatro dimensiones: mente, cuerpo, emoción y energía, y en tres planos: en tu relación contigo (intrapersonal), con los demás (interpersonal) y con algo más grande que tú (transpersonal). Para ello uso todo lo que me han dado mis estudios y mi experiencia, eligiendo con cada persona y cada grupo lo que necesita en su momento.</p>
           <p>La respiración, la voz y lo que cuenta tu cuerpo con su postura y sus gestos están presentes en cada trabajo. A la voz y a la respiración les dedico <a href="#voz" style="color:var(--teja)">su propio espacio</a>.</p>
@@ -594,7 +601,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
 <div class="wv" style="--a:#FBF4EE;--b:#7F99AE" aria-hidden="true"><svg viewBox="0 0 2880 120" preserveAspectRatio="none"><path class="w2" d="M0,0 L2880,0 L2880,70 C2520,10 1800,130 1440,70 C1080,10 360,130 0,70 Z"/><path class="w1" d="M0,0 L2880,0 L2880,50 C2520,115 1800,-15 1440,50 C1080,115 360,-15 0,50 Z"/></svg></div>
 <section id="individual" class="s-azul dark">
   <div class="wrap split">
-    <div class="duo rv"><img src="img/sayo-70.jpg" alt="Mano sobre la roca"><img src="img/sayo-71.jpg" alt="Dos manos que se buscan"><span class="stamp vstamp" data-v="1" style="right:2%;bottom:-4%;left:auto" aria-hidden="true"></span></div>
+    <div class="duo rv"><img src="img/sayo-70-sinv.jpg" alt="Mano sobre la roca" id="manov"><img src="img/sayo-71.jpg" alt="Dos manos que se buscan"><span class="stamp vstamp" data-v="1" data-anchor="manov" style="right:2%;bottom:-4%;left:auto" aria-hidden="true"></span></div>
     <div class="copy rv d1">
       <span class="eyebrow">Para ti</span>
       <h2>Acompañamiento individual y de pareja</h2>
@@ -638,7 +645,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <h2>Una sexualidad consciente e integral</h2>
         <div class="rule"></div>
         <p class="lee">La sexualidad es la energía creadora que impulsa la existencia y atraviesa cada experiencia cotidiana, desde una comida sabrosa o un amanecer hasta dar el pecho a un bebé o hacer el amor.</p>
-        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3" data-marcas="2.2,22.5,45.7"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
+        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3" data-marcas="2.2,22.5,45.7"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
         <details class="more"><summary>Leer más</summary><div class="inner">
           <p class="lee">Por ideas y costumbres heredadas, muchas veces miramos el placer con culpa, miedo y vergüenza. Otras veces lo usamos para tapar vacíos y aliviar tensiones. Mi propuesta es reconciliarnos con él para vivir una sexualidad libre, madura y consciente, con conocimiento y corazón.</p>
           <p class="lee">La inocencia es nuestra verdadera naturaleza: volver a conectar con la tierra, con los elementos y con todo lo vivo. Amplificar los sentidos para abrirnos al gozo, descubrir cada instante y ser salvajemente libres.</p>
@@ -680,7 +687,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="card voz rv">
         <div class="anim" aria-hidden="true"><span></span><span></span><span></span><b></b></div>
         <h3>La voz</h3>
-        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3" data-marcas="2.3,33.5,62"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3" data-marcas="2.3,33.5,62"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
         <p class="lee">La voz es vibración. Con el estrés, el sistema nervioso se acostumbra a vivir en tensión y a veces se colapsa. Esa tensión suele quedarse en la garganta, en la mandíbula… y también en la verija. <a href="https://pubmed.ncbi.nlm.nih.gov/38626037/" target="_blank" rel="noopener"><strong>Hay estudios que relacionan</strong></a> estas zonas: cuando una se aprieta, la otra también, y cuando soltamos una, la otra empieza a relajarse.</p>
         <p class="lee">En las sesiones individuales y en los grupos no solo miramos lo que pensamos, lo que decimos y para qué lo decimos, sino también cómo lo decimos: el tono, el tempo y la presencia de la voz. Para ello, a veces uso el canto, los sonidos y la vibración, que ayudan a expresarnos y a relajar la garganta y la zona pélvica.</p>
         <p class="lee">Cuando tu voz se libera, el placer también encuentra cómo expresarse.</p>
@@ -688,7 +695,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="card resp rv d1">
         <div class="anim" aria-hidden="true"><i></i></div>
         <h3>La respiración</h3>
-        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3" data-marcas="1.7,28.1,55.4,65.6"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button></p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3" data-marcas="1.7,28.1,55.4,65.6"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
         <p class="lee">Respirar es la señal más pura de estar vivos: llega a nosotros al nacer y termina al morir. Es aliento y alimento, un anclaje que no solo te devuelve a la calma cuando hay tormenta, sino que te permite saborear la sencillez de simplemente sentirte respirar.</p>
         <p class="lee">Recordarla y ponerle atención te ayuda a regular el sistema nervioso, sostener tus impulsos y traer paz. Aunque es un pilar básico para explorar la sexualidad con presencia, su valor acompaña cada paso de tu vida.</p>
         <p class="lee">Te invito a usarla como instrumento diario para habitar tu cuerpo, liberar bloqueos y regresar a tu centro.</p>
@@ -820,7 +827,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
     var tr=document.createElement('div');tr.className='traveler';tr.setAttribute('aria-hidden','true');
     st.forEach(function(s){if(s.dataset.v){tr.insertAdjacentHTML('beforeend','<span class="vsym"></span>')}else{var u=s.querySelector('use').getAttribute('href');tr.insertAdjacentHTML('beforeend','<svg viewBox="0 0 60 60"><use href="'+u+'"/></svg>')}});
     document.body.appendChild(tr);var sv=tr.children,A=[];
-    function measure(){var tw=tr.offsetWidth||50;A=st.map(function(s){if(s.dataset.final){var L=document.getElementById('flogo').getBoundingClientRect();return{x:L.left+L.width*.32+window.scrollX,y:L.top+L.height*.485+window.scrollY,c:getComputedStyle(document.getElementById('flogo')).color,sc:(L.width*217/420)/(.84*tw),op:0,fin:1}}var r=s.getBoundingClientRect();return{x:r.left+r.width/2+window.scrollX,y:r.top+r.height/2+window.scrollY,c:getComputedStyle(s).color,sc:1,op:.7}})}
+    function measure(){var tw=tr.offsetWidth||50;A=st.map(function(s){if(s.dataset.final){var L=document.getElementById('flogo').getBoundingClientRect();return{x:L.left+L.width*.32+window.scrollX,y:L.top+L.height*.485+window.scrollY,c:getComputedStyle(document.getElementById('flogo')).color,sc:(L.width*217/420)/(.84*tw),op:0,fin:1}}if(s.dataset.anchor){var im=document.getElementById(s.dataset.anchor);if(im){var R=im.getBoundingClientRect(),nw=867,nh=1300,k=Math.max(R.width/nw,R.height/nh),dw=nw*k,dh=nh*k;return{x:R.left+(R.width-dw)/2+.499*dw+window.scrollX,y:R.top+(R.height-dh)/2+.702*dh+window.scrollY,c:'#FFF8F1',sc:(.126*dw)/(.84*tw),op:.95}}}var r=s.getBoundingClientRect();return{x:r.left+r.width/2+window.scrollX,y:r.top+r.height/2+window.scrollY,c:getComputedStyle(s).color,sc:1,op:.7}})}
     function sm(t){return t<=0?0:t>=1?1:t*t*(3-2*t)}
     var cx=null,cy=null,cr=0,tx=0,ty=0,trr=0,run=false,ti=0,tt=0,tsc=1,csc=1,top_=.7,cop=.7;
     function target(){
@@ -861,7 +868,8 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
   document.querySelectorAll('a.ver-exp').forEach(function(a){a.addEventListener('click',function(e){var h=document.getElementById('experiencia');if(!h)return;e.preventDefault();var d=h.closest('details');if(d&&!d.open)d.open=true;setTimeout(function(){window.scrollTo({top:h.getBoundingClientRect().top+window.scrollY-110,behavior:'smooth'})},80)})});
 
   (function(){var cur=null,btn=null;
-    function st(b,m){b.classList.toggle('on',m==='play');b.querySelector('.ei').textContent=(m==='play'?'❚❚':'▶');b.querySelector('.et').textContent=(m==='play'?'Pausar':(m==='pause'?'Seguir escuchando':'Escúchalo con mi voz'))}
+    function st(b,m){var r=b.parentNode.querySelector('.reiniciar');if(r)r.hidden=(m!=='pause');b.classList.toggle('on',m==='play');b.querySelector('.ei').textContent=(m==='play'?'❚❚':'▶');b.querySelector('.et').textContent=(m==='play'?'Pausar':(m==='pause'?'Seguir escuchando':'Escúchalo con mi voz'))}
+    document.querySelectorAll('.reiniciar').forEach(function(r){r.addEventListener('click',function(){var b=r.parentNode.querySelector('.escuchar');if(btn===b&&cur){cur.currentTime=0;var p=cur.play();if(p&&p.catch)p.catch(function(){});st(b,'play')}})});
     document.querySelectorAll('.escuchar').forEach(function(b){b.addEventListener('click',function(){
     if(btn===b&&cur){if(cur.paused){cur.play();st(b,'play')}else{cur.pause();st(b,'pause')}return}
     if(cur){cur.pause();if(btn){st(btn,'stop')}}
@@ -892,5 +900,12 @@ n.querySelectorAll('ul.links a').forEach(function(a){a.addEventListener('click',
 document.addEventListener('click',function(e){if(!n.contains(e.target))close()});})();
 </script>
 <script>(function(){var bs=document.querySelectorAll('.gs');bs.forEach(function(b){b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';bs.forEach(function(x){x.setAttribute('aria-expanded','false');document.getElementById(x.getAttribute('aria-controls')).hidden=true});if(!open){b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false}})})})();</script>
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Cartel"><button type="button" aria-label="Cerrar">×</button><img alt=""></div>
+<script>
+(function(){var v=document.getElementById('visor'),im=v.querySelector('img');
+function cerrar(){v.classList.remove('abierto');document.body.style.overflow=''}
+document.querySelectorAll('.ver-cartel').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.alt||'';v.classList.add('abierto');document.body.style.overflow='hidden';v.querySelector('button').focus()})});
+v.addEventListener('click',cerrar);document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});})();
+</script>
 </body>
 </html>
