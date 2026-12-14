@@ -355,6 +355,15 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 .cform textarea{resize:vertical;min-height:110px}
 .cform .ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;letter-spacing:0;line-height:1.5}
 .cform .ok input{margin-top:3px;accent-color:#D48E6D}
+.pinfo{margin:-4px 0 0;font-size:.74rem;line-height:1.6;opacity:.85}
+.pinfo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.priv{position:fixed;inset:0;z-index:102;background:rgba(30,20,15,.6);display:none;align-items:center;justify-content:center;padding:20px}
+.priv.abierto{display:flex}
+.priv .pbox{position:relative;background:#FAF6F1;color:var(--text);max-width:620px;max-height:85vh;overflow:auto;border-radius:18px;padding:34px 30px 28px;box-shadow:0 20px 60px rgba(0,0,0,.35);font-size:.88rem;line-height:1.75}
+.priv h3{font-family:"Lora",serif;font-weight:500;font-size:1.35rem;margin:0 0 14px}
+.priv h4{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teja);margin:16px 0 4px}
+.priv p{margin:0}
+.priv .tax{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--teja);background:#FFF8F1;color:var(--text);font-size:1.3rem;cursor:pointer}
 .cform .hp{display:none}
 .cform .btn{justify-self:start}
 .fmsg{margin:0;font-family:"Lora",serif;font-style:italic;min-height:1.4em}
@@ -817,7 +826,8 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <label>Email<input type="email" name="email" required autocomplete="email"></label>
         <label>Teléfono<input type="tel" name="phone" autocomplete="tel"></label>
         <label>¿En qué te puedo ayudar?<textarea name="message" rows="4" required></textarea></label>
-        <label class="ok"><input type="checkbox" name="privacidad" value="acepto" required> Acepto que Sayo De León Cruz use estos datos solo para responder a mi consulta. No se ceden a nadie.</label>
+        <label class="ok"><input type="checkbox" name="privacidad" value="acepto" required> Acepto que Sayo De León Cruz use estos datos solo para responder a mi consulta.</label>
+        <p class="pinfo">Tus datos están protegidos: solo los uso para contestarte, no se ceden a nadie y puedes pedirme que los borre cuando quieras. <a href="#" class="ver-priv">Más información</a></p>
         <button class="btn" type="submit">Enviar</button>
         <p class="fmsg" id="fmsg" role="status"></p>
       </form>
@@ -826,7 +836,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="redes"><a href="https://www.instagram.com/sayodeleoncruz/" target="_blank" rel="noopener" aria-label="Instagram de Sayo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/sayo.deleoncruz/" target="_blank" rel="noopener" aria-label="Facebook de Sayo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg><span>Facebook</span></a></div>
     </div>
   </div>
-  <footer><span class="logo" id="flogo"></span><span class="stamp vstamp" data-v="1" data-final="1" style="position:absolute;left:0;bottom:0" aria-hidden="true"></span><br>Educación sexual consciente · Sayo De León Cruz<br><small style="opacity:.8">© 2026 Sayo De León Cruz · A tu verija. Textos y fotografías protegidos: no se permite su uso sin permiso.</small></footer>
+  <footer><span class="logo" id="flogo"></span><span class="stamp vstamp" data-v="1" data-final="1" style="position:absolute;left:0;bottom:0" aria-hidden="true"></span><br>Educación sexual consciente · Sayo De León Cruz<br><small style="opacity:.8">© 2026 Sayo De León Cruz · A tu verija. Textos y fotografías protegidos: no se permite su uso sin permiso. · <a href="#" class="ver-priv" style="color:inherit">Privacidad</a></small></footer>
 </section>
 
 <script>
@@ -985,6 +995,21 @@ function cerrar(){v.classList.remove('abierto');f.innerHTML='';document.body.sty
 document.querySelectorAll('.ver-video').forEach(function(b){b.addEventListener('click',function(){f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0" title="Vídeo de presentación de Sexosentido" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';v.classList.add('abierto');document.body.style.overflow='hidden';v.querySelector('.tax').focus()})});
 v.querySelector('.tax').addEventListener('click',cerrar);v.addEventListener('click',function(e){if(e.target===v)cerrar()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&v.classList.contains('abierto'))cerrar()});})();
+</script>
+<div class="priv" id="priv" role="dialog" aria-modal="true" aria-label="Privacidad"><div class="pbox"><button type="button" class="tax" aria-label="Cerrar">×</button>
+<h3>Privacidad</h3>
+<h4>Quién cuida tus datos</h4><p>Sayo De León Cruz (A tu verija). Contacto: <a href="mailto:hola@atuverija.com">hola@atuverija.com</a>.</p>
+<h4>Para qué</h4><p>Solo para responder a la consulta que me envías desde el formulario, por correo o por WhatsApp. No los uso para publicidad ni hago perfiles.</p>
+<h4>Por qué puedo usarlos</h4><p>Porque tú me das tu permiso al marcar la casilla y enviarme el mensaje.</p>
+<h4>Cuánto tiempo</h4><p>Lo necesario para atender tu consulta. Después los borro, salvo que sigamos en contacto porque así lo quieras.</p>
+<h4>Quién más los ve</h4><p>Nadie. No se ceden a terceras personas. Solo pasan por los servicios técnicos que hacen funcionar la web y el correo (envío del formulario, alojamiento y correo electrónico).</p>
+<h4>Tus derechos</h4><p>Puedes pedirme en cualquier momento ver, corregir o borrar tus datos, o retirar tu permiso, escribiendo a <a href="mailto:hola@atuverija.com">hola@atuverija.com</a>. Si crees que no los he tratado bien, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+<h4>Cookies</h4><p>Esta web no usa cookies de seguimiento ni de publicidad. El vídeo de YouTube solo se carga si pulsas para verlo.</p>
+</div></div>
+<script>
+(function(){var p=document.getElementById('priv');function c(){p.classList.remove('abierto');document.body.style.overflow=''}
+document.querySelectorAll('.ver-priv').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();p.classList.add('abierto');document.body.style.overflow='hidden';p.querySelector('.tax').focus()})});
+p.querySelector('.tax').addEventListener('click',c);p.addEventListener('click',function(e){if(e.target===p)c()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&p.classList.contains('abierto'))c()});})();
 </script>
 </body>
 </html>
