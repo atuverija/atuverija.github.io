@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sayo De León Cruz · Terapia y educación sexual · A tu verija</title>
-<meta name="description" content="Terapia y educación sexual consciente con Sayo De León Cruz. Acompañamiento individual, de pareja y en grupo, en Canarias y online. Talleres y círculos.">
+<title>Terapia y educación sexual en Tenerife · Sayo De León Cruz · A tu verija</title>
+<meta name="description" content="Terapia y educación sexual consciente en Tenerife y online con Sayo De León Cruz. Sesiones individuales y terapia de pareja, talleres, tardeos y círculos.">
 <link rel="canonical" href="https://atuverija.com/">
 <meta name="robots" content="index, follow">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icono.png">
 <meta name="theme-color" content="#855636">
@@ -35,10 +36,14 @@
       "image": "https://atuverija.com/img/compartir.jpg",
       "logo": "https://atuverija.com/img/icono.png",
       "slogan": "La naturaleza del placer nos conecta con nuestra libertad de vivir.",
-      "description": "Terapia y educación sexual consciente con Sayo De León Cruz. Acompañamiento individual, de pareja y en grupo, en Canarias y online. Talleres y círculos.",
+      "description": "Terapia y educación sexual consciente en Tenerife y online con Sayo De León Cruz. Sesiones individuales y terapia de pareja, talleres, tardeos y círculos.",
       "telephone": "+34627052334",
       "email": "hola@atuverija.com",
       "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Tenerife"
+        },
         {
           "@type": "AdministrativeArea",
           "name": "Canarias"
@@ -152,7 +157,7 @@ h3{font-family:"Lora",serif;font-weight:500;font-size:1.15rem;margin:26px 0 8px}
 .nav ul a{text-decoration:none}
 .nav ul a:hover{text-decoration:underline;text-underline-offset:6px}
 @media(max-width:900px){.nav ul{display:none}}
-.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:100px 24px 120px;overflow:hidden;isolation:isolate;background-image:url('img/sayo-110.jpg?v=2');background-size:135% auto;background-position:50% 100%;background-repeat:no-repeat;background-color:#3a2a20;animation:pan 16s ease-in-out infinite alternate}
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;padding:100px 24px 120px;overflow:hidden;isolation:isolate;background-image:url('img/sayo-110.jpg?v=2');background-size:135% auto;background-position:50% 100%;background-repeat:no-repeat;background-color:#3a2a20;animation:pan 10s ease-in-out infinite alternate}
 @keyframes pan{from{background-position:50% 100%}to{background-position:50% 12%}}
 @media(max-aspect-ratio:4/3){.hero{background-size:cover}}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.12) 50%,rgba(0,0,0,.32));z-index:-1}
@@ -221,6 +226,7 @@ details.more .inner{padding-top:14px;animation:fade .5s ease}
 .bigq{font-family:"Lora",serif;font-size:7rem;line-height:.6;color:var(--terra);opacity:.35;display:block;height:50px}
 .round img{width:100%;height:clamp(380px,40vw,520px);object-fit:cover;object-position:50% 8%;border-radius:50% 50% 46% 54%/55% 55% 45% 45%}
 .social{margin-top:24px;font-size:.82rem}
+.zona{margin:30px 0 -10px;font-size:.92rem;font-style:italic;opacity:.9}
 .social a{text-decoration:none;border-bottom:1px solid var(--terra);margin:0 8px}
 footer{text-align:center;padding:30px 20px 50px;font-size:.75rem;color:var(--marron)}
 footer .logo{width:130px;color:var(--text);margin-bottom:8px}
@@ -387,6 +393,9 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 @keyframes rip{0%,54%{transform:scale(1);opacity:0}56%{transform:scale(1);opacity:.7}92%,100%{transform:scale(3.8);opacity:0}}
 @media (prefers-reduced-motion:reduce){.flor .petals,.flor .mag circle,.flor .ripples circle{animation:none}}
 .flor .pt{cursor:pointer;outline:none}
+/* 14-12: sin recuadro al tocar en el móvil (el anillo que respira y la voz) */
+.flor [data-k],.flor [data-k]:focus,.flor [data-k]:focus-visible{outline:none;-webkit-tap-highlight-color:transparent}
+.flor svg{-webkit-tap-highlight-color:transparent}
 .flor .pt path{opacity:.88;transition:opacity .3s,transform .4s;transform-origin:250px 214px}
 .flor .pt text{font:500 13px "Lora",serif;text-anchor:middle;pointer-events:none}
 .flor .pt:hover path,.flor .pt:focus path{opacity:1;transform:scale(1.07)}
@@ -405,7 +414,7 @@ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
 html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 .wv{overflow-x:clip}
 .nav{max-width:100vw}
-@media(max-aspect-ratio:4/3){.hero{background-size:auto 135%!important;animation:panm 14s ease-in-out infinite alternate}}
+@media(max-aspect-ratio:4/3){.hero{background-size:auto 135%!important;animation:panm 9s ease-in-out infinite alternate}}
 @keyframes panm{from{background-position:50% 100%}to{background-position:45% 0%}}
 .grupos-todo{margin-top:18px}
 /* Símbolos de los grupos (07-12) */
@@ -427,6 +436,17 @@ html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 .visor.abierto{display:flex}
 .visor img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .visor button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:none;background:#FAF6F1;color:#4A3428;font-size:1.4rem;cursor:pointer}
+/* 14-12: talleres anteriores (carteles en un visor, sin imágenes en la página) */
+.gp .ver-talleres{display:inline-block;margin-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:inherit}
+.galt{position:fixed;inset:0;z-index:101;background:rgba(30,20,15,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:64px 56px 20px;-webkit-tap-highlight-color:transparent}
+.galt.abierto{display:flex}
+.galt img{width:min(100%,560px,(100vh - 170px)*1000/1096);aspect-ratio:1000/1096;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#EDD9C7}
+.galt .tax,.galt .taprev,.galt .tanext{position:absolute;width:44px;height:44px;border-radius:50%;border:none;background:#FAF6F1;color:#4A3428;font-size:1.4rem;cursor:pointer;line-height:1}
+.galt .tax{top:14px;right:14px}.galt .taprev{left:8px;top:50%}.galt .tanext{right:8px;top:50%}
+.galt .tapie{margin-top:12px;color:#FAF6F1;font-size:.85rem;text-align:center;display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center}
+.galt .tapie a{color:#FAF6F1;border:1.5px solid #FAF6F1;border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:600}
+.galt .tatit{position:absolute;top:24px;left:20px;color:#FAF6F1;font:600 .72rem "Montserrat",sans-serif;letter-spacing:.2em}
+@media (max-width:600px){.galt{padding:64px 14px 90px}.galt .taprev,.galt .tanext{top:auto;bottom:22px}.galt .taprev{left:22px}.galt .tanext{right:22px}}
 .reiniciar{background:none;border:none;font:500 .82rem/1 Montserrat,sans-serif;color:var(--teja);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:10px 8px;margin-left:6px;min-height:40px}.card .reiniciar{color:#FAF6F1}
 .card .escuchar{background:#FAF6F1;color:#4A3428;border:none;box-shadow:0 4px 14px rgba(0,0,0,.18);font-weight:600}.card .escuchar:hover{background:#fff}.card .escuchar.on{background:#4A3428;color:#FAF6F1}
 
@@ -608,7 +628,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="rule"></div>
       <p>Un espacio solo para ti, o para ti y tu pareja, para mirar lo que necesites en este momento de tu vida: tu cuerpo, tu deseo, tus creencias, tus vínculos.</p>
       <details class="more"><summary>Leer más</summary><div class="inner">
-        <p>Las sesiones pueden ser <strong>a domicilio</strong> u <strong>online</strong>, desde donde estés. En cada una elijo contigo las herramientas que te sirven en ese momento: la comunicación, los laberintos de la mente, el cuerpo y el movimiento, la conciencia corporal, la respiración, la voz, los actos simbólicos… Todo lo que forma parte de mi manera de trabajar, a tu medida.</p>
+        <p>Las sesiones de terapia individual y de pareja pueden ser <strong>a domicilio, en Tenerife,</strong> u <strong>online</strong>, desde donde estés. En cada una elijo contigo las herramientas que te sirven en ese momento: la comunicación, los laberintos de la mente, el cuerpo y el movimiento, la conciencia corporal, la respiración, la voz, los actos simbólicos… Todo lo que forma parte de mi manera de trabajar, a tu medida.</p>
       </div></details>
     </div>
   </div>
@@ -626,7 +646,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="rule"></div>
       <p>Cuando compartimos en grupo, el aprendizaje y el placer se multiplican: nos hacemos espejo y entendemos que no estamos solos. Hay más personas que pasan por dificultades y que son capaces de darse cuenta de lo que les impide disfrutar de la vida. Diseño cada encuentro adaptado a las necesidades, curiosidades e inquietudes del momento, del lugar y de las personas.</p>
       <div class="inner grupos-todo">
-        <div class="gsym"><button class="gs" type="button" aria-expanded="false" aria-controls="gp0" data-i="0"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" stroke-dasharray="1.5 3.5" opacity=".6"/><g fill="#FFF8F1" stroke="none"><circle cx="24" cy="8" r="3"/><circle cx="37.9" cy="16" r="3"/><circle cx="37.9" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="10.1" cy="32" r="3"/><circle cx="10.1" cy="16" r="3"/></g><path d="M24 30.5c-3.2 0-5.3-2.2-5.3-5.1 0-3.3 3.1-5 3.3-8.9 2.1 1.6 3.4 3.4 3.5 5.5.9-.8 1.3-1.9 1.3-3 2 1.9 3.3 4 3.3 6.4 0 2.9-2.2 5.1-6.1 5.1z"/></svg><span>Talleres y retiros</span></button><button class="gs" type="button" aria-expanded="false" aria-controls="gp1" data-i="1"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-16 18 24)"><path d="M12 14h11c0 8-2.5 12-5.5 12S12 22 12 14z"/><path d="M17.5 26v10M13.5 36h8"/></g><g transform="rotate(16 30 24)"><path d="M25 14h11c0 8-2.5 12-5.5 12S25 22 25 14z"/><path d="M30.5 26v10M26.5 36h8"/></g><path d="M24 5v4M19.5 7l2 2.5M28.5 7l-2 2.5"/></svg><span>Tardeo: el juego del erotismo</span></button><button class="gs" type="button" aria-expanded="false" aria-controls="gp2" data-i="2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 38c5.5-2.2 11.5-2 17 1 5.5-3 11.5-3.2 17-1V24c-5.5-2.2-11.5-2-17 1-5.5-3-11.5-3.2-17-1z"/><path d="M24 25v14"/><path d="M24 25V13"/><path d="M24 19c-5 0-7.5-3-7.5-7 4.5 0 7.5 2.6 7.5 7z"/><path d="M24 16c0-4.4 2.6-7 7-7 0 4-2.3 7-7 7z"/></svg><span>Proyectos a medida para instituciones</span></button></div><p class="ghint">Pincha en cada símbolo para saber más</p><div class="gpanels"><div class="gp" id="gp0" hidden><strong>Talleres y retiros</strong>En centros privados, holísticos o relacionados con la salud: de una mañana o una tarde, de fin de semana o de varios días. Algunos de mis talleres: «La naturaleza del placer», «Sexualidad creativa», «Los ciclos de la mujer», «Relaciones de género», «Energía sexual» y «Masaje genital».</div><div class="gp" id="gp1" hidden><strong>Tardeo: el juego del erotismo</strong>Un encuentro a domicilio para grupos de amistades o parejas: divertido, social y con juegos. Hablamos de celos, de relaciones y del erotismo sin tabúes, practicando la desinhibición con inocencia: rompiendo prejuicios y abriéndonos, con o sin miedo a ser juzgados. Todo ello aderezado con risas y aprendizaje.</div><div class="gp" id="gp2" hidden><strong>Proyectos a medida para instituciones</strong>Para ayuntamientos, centros educativos, centros culturales, casas de la juventud, centros de mayores, centros para personas migrantes, asociaciones y colectivos: educación sexual, relaciones e igualdad, adaptadas a cada edad y a cada grupo. Charlas, talleres, círculos de mujeres y encuentros a medida. Puedes ver algunos de estos proyectos en <a href="#experiencia" class="ver-exp" style="color:inherit;text-decoration:underline">mi experiencia</a>.</div></div>
+        <div class="gsym"><button class="gs" type="button" aria-expanded="false" aria-controls="gp0" data-i="0"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16" stroke-dasharray="1.5 3.5" opacity=".6"/><g fill="#FFF8F1" stroke="none"><circle cx="24" cy="8" r="3"/><circle cx="37.9" cy="16" r="3"/><circle cx="37.9" cy="32" r="3"/><circle cx="24" cy="40" r="3"/><circle cx="10.1" cy="32" r="3"/><circle cx="10.1" cy="16" r="3"/></g><path d="M24 30.5c-3.2 0-5.3-2.2-5.3-5.1 0-3.3 3.1-5 3.3-8.9 2.1 1.6 3.4 3.4 3.5 5.5.9-.8 1.3-1.9 1.3-3 2 1.9 3.3 4 3.3 6.4 0 2.9-2.2 5.1-6.1 5.1z"/></svg><span>Talleres y retiros</span></button><button class="gs" type="button" aria-expanded="false" aria-controls="gp1" data-i="1"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-16 18 24)"><path d="M12 14h11c0 8-2.5 12-5.5 12S12 22 12 14z"/><path d="M17.5 26v10M13.5 36h8"/></g><g transform="rotate(16 30 24)"><path d="M25 14h11c0 8-2.5 12-5.5 12S25 22 25 14z"/><path d="M30.5 26v10M26.5 36h8"/></g><path d="M24 5v4M19.5 7l2 2.5M28.5 7l-2 2.5"/></svg><span>Tardeo: el juego del erotismo</span></button><button class="gs" type="button" aria-expanded="false" aria-controls="gp2" data-i="2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 38c5.5-2.2 11.5-2 17 1 5.5-3 11.5-3.2 17-1V24c-5.5-2.2-11.5-2-17 1-5.5-3-11.5-3.2-17-1z"/><path d="M24 25v14"/><path d="M24 25V13"/><path d="M24 19c-5 0-7.5-3-7.5-7 4.5 0 7.5 2.6 7.5 7z"/><path d="M24 16c0-4.4 2.6-7 7-7 0 4-2.3 7-7 7z"/></svg><span>Proyectos a medida para instituciones</span></button></div><p class="ghint">Pincha en cada símbolo para saber más</p><div class="gpanels"><div class="gp" id="gp0" hidden><strong>Talleres y retiros</strong>En centros privados, holísticos o relacionados con la salud: de una mañana o una tarde, de fin de semana o de varios días. Algunos de mis talleres: «La naturaleza del placer», «Sexualidad creativa», «Los ciclos de la mujer», «Relaciones de género», «Energía sexual» y «Masaje genital». <a href="#" class="ver-talleres">Ver talleres anteriores →</a></div><div class="gp" id="gp1" hidden><strong>Tardeo: el juego del erotismo</strong>Un encuentro a domicilio para grupos de amistades o parejas: divertido, social y con juegos. Hablamos de celos, de relaciones y del erotismo sin tabúes, practicando la desinhibición con inocencia: rompiendo prejuicios y abriéndonos, con o sin miedo a ser juzgados. Todo ello aderezado con risas y aprendizaje.</div><div class="gp" id="gp2" hidden><strong>Proyectos a medida para instituciones</strong>Para ayuntamientos, centros educativos, centros culturales, casas de la juventud, centros de mayores, centros para personas migrantes, asociaciones y colectivos: educación sexual, relaciones e igualdad, adaptadas a cada edad y a cada grupo. Charlas, talleres, círculos de mujeres y encuentros a medida. Puedes ver algunos de estos proyectos en <a href="#experiencia" class="ver-exp" style="color:inherit;text-decoration:underline">mi experiencia</a>.</div></div>
         <div class="gal-wrap"><div class="gal" id="gal"><img src="img/grupo-3.jpg" alt="Participantes acompañándose durante un ejercicio de grupo" loading="lazy"><img src="img/grupo-4.jpg" alt="Círculo de mujeres alrededor de un altar con velas" loading="lazy"><img src="img/grupo-5.jpg" alt="Grupo de mujeres abrazadas en círculo" loading="lazy"><img src="img/grupo-10.jpg" alt="Dos participantes abrazándose" loading="lazy"><img src="img/grupo-11.jpg" alt="Participantes de un taller acompañándose en una sala con espejos" loading="lazy"><img src="img/grupo-7.jpg" alt="Grupo de mujeres vestidas de blanco" loading="lazy"><img src="img/grupo-8.jpg" alt="Grupo de mujeres junto al mar" loading="lazy"><img src="img/grupo-6.jpg" alt="Taller con movimiento en un centro educativo" loading="lazy"><img src="img/grupo-1.jpg" alt="Grupo en círculo durante un taller" loading="lazy"></div>
         <button class="garr gprev" type="button" aria-label="Foto anterior">‹</button><button class="garr gnext" type="button" aria-label="Foto siguiente">›</button></div>
       </div>
@@ -645,7 +665,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <h2>Una sexualidad consciente e integral</h2>
         <div class="rule"></div>
         <p class="lee">La sexualidad es la energía creadora que impulsa la existencia y atraviesa cada experiencia cotidiana, desde una comida sabrosa o un amanecer hasta dar el pecho a un bebé o hacer el amor.</p>
-        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3" data-marcas="2.2,22.5,45.7"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
+        <p style="margin-top:14px"><button class="escuchar" type="button" data-audio="audios/01-sexualidad.mp3" data-marcas="1.8,20.2,46.5"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
         <details class="more"><summary>Leer más</summary><div class="inner">
           <p class="lee">Por ideas y costumbres heredadas, muchas veces miramos el placer con culpa, miedo y vergüenza. Otras veces lo usamos para tapar vacíos y aliviar tensiones. Mi propuesta es reconciliarnos con él para vivir una sexualidad libre, madura y consciente, con conocimiento y corazón.</p>
           <p class="lee">La inocencia es nuestra verdadera naturaleza: volver a conectar con la tierra, con los elementos y con todo lo vivo. Amplificar los sentidos para abrirnos al gozo, descubrir cada instante y ser salvajemente libres.</p>
@@ -687,18 +707,18 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
       <div class="card voz rv">
         <div class="anim" aria-hidden="true"><span></span><span></span><span></span><b></b></div>
         <h3>La voz</h3>
-        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3" data-marcas="2.3,33.5,62"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
-        <p class="lee">La voz es vibración. Con el estrés, el sistema nervioso se acostumbra a vivir en tensión y a veces se colapsa. Esa tensión suele quedarse en la garganta, en la mandíbula… y también en la verija. <a href="https://pubmed.ncbi.nlm.nih.gov/38626037/" target="_blank" rel="noopener"><strong>Hay estudios que relacionan</strong></a> estas zonas: cuando una se aprieta, la otra también, y cuando soltamos una, la otra empieza a relajarse.</p>
-        <p class="lee">En las sesiones individuales y en los grupos no solo miramos lo que pensamos, lo que decimos y para qué lo decimos, sino también cómo lo decimos: el tono, el tempo y la presencia de la voz. Para ello, a veces uso el canto, los sonidos y la vibración, que ayudan a expresarnos y a relajar la garganta y la zona pélvica.</p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/02-voz.mp3" data-marcas="1.3,37.1,66.6"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
+        <p class="lee">La voz es vibración. Con el estrés cotidiano nos acostumbramos a vivir en tensión y a veces colapsamos. Esa tensión suele quedarse en la garganta, en la mandíbula… y también en la verija. <a href="https://pubmed.ncbi.nlm.nih.gov/38626037/" target="_blank" rel="noopener"><strong>Hay estudios que relacionan</strong></a> estas zonas: cuando una se aprieta, la otra también, y cuando soltamos una, la otra empieza a relajarse.</p>
+        <p class="lee">En las sesiones individuales y en los grupos no solo miramos lo que pensamos, lo que decimos y para qué lo decimos, sino también cómo lo decimos: el tono, el tempo y la presencia de la voz. Para ello, a veces usamos el canto, los sonidos y la vibración, que ayudan a expresarnos y a relajar la garganta y la zona pélvica.</p>
         <p class="lee">Cuando tu voz se libera, el placer también encuentra cómo expresarse.</p>
       </div>
       <div class="card resp rv d1">
         <div class="anim" aria-hidden="true"><i></i></div>
         <h3>La respiración</h3>
-        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3" data-marcas="1.7,28.1,55.4,65.6"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
+        <p style="margin:0 0 18px"><button class="escuchar" type="button" data-audio="audios/03-respiracion.mp3" data-marcas="2.1,28.7,49.6,60.5"><span class="ei">▶</span> <span class="et">Escúchalo con mi voz</span></button> <button class="reiniciar" type="button" hidden>↺ Empezar de nuevo</button></p>
         <p class="lee">Respirar es la señal más pura de estar vivos: llega a nosotros al nacer y termina al morir. Es aliento y alimento, un anclaje que no solo te devuelve a la calma cuando hay tormenta, sino que te permite saborear la sencillez de simplemente sentirte respirar.</p>
         <p class="lee">Recordarla y ponerle atención te ayuda a regular el sistema nervioso, sostener tus impulsos y traer paz. Aunque es un pilar básico para explorar la sexualidad con presencia, su valor acompaña cada paso de tu vida.</p>
-        <p class="lee">Te invito a usarla como instrumento diario para habitar tu cuerpo, liberar bloqueos y regresar a tu centro.</p>
+        <p class="lee">Te invito a usarla como instrumento diario para habitar tu cuerpo, para liberar bloqueos y regresar a tu centro.</p>
         <p class="lee">Prueba ahora, siguiendo el círculo:</p>
         <p class="say" id="say">Inhala…</p>
       </div>
@@ -768,6 +788,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <button class="btn" type="submit">Enviar</button>
         <p class="fmsg" id="fmsg" role="status"></p>
       </form>
+      <p class="zona">Sesiones a domicilio en Tenerife y online desde cualquier lugar.</p>
       <div class="social">WhatsApp 627 052 334 · <a href="mailto:hola@atuverija.com">hola@atuverija.com</a><a href="https://www.instagram.com/sayodeleoncruz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/sayo.deleoncruz/" target="_blank" rel="noopener">Facebook</a></div>
     </div>
   </div>
@@ -906,6 +927,22 @@ document.addEventListener('click',function(e){if(!n.contains(e.target))close()})
 function cerrar(){v.classList.remove('abierto');document.body.style.overflow=''}
 document.querySelectorAll('.ver-cartel').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.alt||'';v.classList.add('abierto');document.body.style.overflow='hidden';v.querySelector('button').focus()})});
 v.addEventListener('click',cerrar);document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});})();
+</script>
+<div class="galt" id="galt" role="dialog" aria-modal="true" aria-label="Talleres anteriores"><span class="tatit">TALLERES ANTERIORES</span><button type="button" class="tax" aria-label="Cerrar">×</button><button type="button" class="taprev" aria-label="Cartel anterior">‹</button><img alt=""><button type="button" class="tanext" aria-label="Cartel siguiente">›</button><div class="tapie"><span class="tanum"></span><a class="tavid" href="https://youtu.be/KHljQT5fwDA" target="_blank" rel="noopener" hidden>▶ Ver vídeo</a></div></div>
+<script>
+(function(){var L=[{"src": "img/talleres/cartel-03.jpg", "alt": "Taller introductorio sobre los arquetipos de la mujer: la hechicera, seducción", "video": ""}, {"src": "img/talleres/cartel-05.jpg", "alt": "Taller de sexualidad creativa femenina para mujeres, Centro Mantra", "video": "https://youtu.be/KHljQT5fwDA"}, {"src": "img/talleres/cartel-02.jpg", "alt": "Taller de iniciación a la sexualidad creativa", "video": "https://youtu.be/KHljQT5fwDA"}, {"src": "img/talleres/cartel-04.jpg", "alt": "Taller «La naturaleza del placer»", "video": ""}, {"src": "img/talleres/cartel-08.jpg", "alt": "Taller de sexualidad creativa femenina", "video": "https://youtu.be/KHljQT5fwDA"}, {"src": "img/talleres/cartel-01.jpg", "alt": "Cena Taller «El sentido del placer», especial parejas, con la chef Isabel Alonso", "video": ""}, {"src": "img/talleres/cartel-12.jpg", "alt": "Curso taller vivencial «Sexosentido»", "video": ""}, {"src": "img/talleres/cartel-11.jpg", "alt": "Taller de iniciación a la sexualidad creativa", "video": "https://youtu.be/KHljQT5fwDA"}, {"src": "img/talleres/cartel-06.jpg", "alt": "Taller especial parejas «El reencuentro del amor y el éxtasis»", "video": ""}, {"src": "img/talleres/cartel-10.jpg", "alt": "Taller de iniciación a la sexualidad creativa", "video": "https://youtu.be/KHljQT5fwDA"}, {"src": "img/talleres/cartel-07.jpg", "alt": "Taller degustación «Sexualidad y relaciones»", "video": ""}, {"src": "img/talleres/cartel-09.jpg", "alt": "Talleres «Sexualidad y vida»: comunicación sexual", "video": ""}];
+var g=document.getElementById('galt'),im=g.querySelector('img'),n=g.querySelector('.tanum'),vd=g.querySelector('.tavid'),i=0,x0=null;
+function ver(k){i=(k+L.length)%L.length;im.src=L[i].src;im.alt=L[i].alt;n.textContent=(i+1)+' / '+L.length;vd.hidden=!L[i].video;var p=new Image();p.src=L[(i+1)%L.length].src}
+function cerrar(){g.classList.remove('abierto');document.body.style.overflow=''}
+document.querySelectorAll('.ver-talleres').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();ver(0);g.classList.add('abierto');document.body.style.overflow='hidden';g.querySelector('.tax').focus()})});
+g.querySelector('.tax').addEventListener('click',cerrar);
+g.querySelector('.taprev').addEventListener('click',function(e){e.stopPropagation();ver(i-1)});
+g.querySelector('.tanext').addEventListener('click',function(e){e.stopPropagation();ver(i+1)});
+g.addEventListener('click',function(e){if(e.target===g)cerrar()});
+document.addEventListener('keydown',function(e){if(!g.classList.contains('abierto'))return;if(e.key==='Escape')cerrar();if(e.key==='ArrowLeft')ver(i-1);if(e.key==='ArrowRight')ver(i+1)});
+im.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+im.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)ver(d<0?i+1:i-1);x0=null});
+})();
 </script>
 </body>
 </html>
