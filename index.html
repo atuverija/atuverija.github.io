@@ -451,6 +451,7 @@ html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 .visor button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:none;background:#FAF6F1;color:#4A3428;font-size:1.4rem;cursor:pointer}
 /* 14-12: trabajos anteriores en «Mi experiencia» */
 .tant{font-family:"Lora",serif;font-weight:500;font-size:1.15rem;margin:26px 0 14px}
+.tant-b{display:flex;flex-direction:column;justify-content:flex-end}.tant-b .tant{margin:22px 0 10px;font-size:1.05rem}.tant-b .tant-c{flex:none}
 .tant-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:22px}
 .tant-c{display:flex;flex-direction:column;text-align:left;border:0;padding:0;background:#FFF8F1;border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 8px 24px rgba(74,52,40,.08);transition:transform .3s,box-shadow .3s;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
 .tant-c:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(74,52,40,.14)}
@@ -458,10 +459,18 @@ html{overflow-x:hidden;overflow-x:clip}body{overflow-x:hidden;overflow-x:clip}
 .tant-im.pila img{position:absolute;width:52%;aspect-ratio:1000/1096;object-fit:cover;top:12%;border-radius:6px;box-shadow:0 6px 16px rgba(74,52,40,.25)}
 .tant-im.pila img:nth-child(1){left:8%;transform:rotate(-8deg)}.tant-im.pila img:nth-child(2){left:24%;transform:rotate(2deg);z-index:1}.tant-im.pila img:nth-child(3){left:40%;transform:rotate(9deg)}
 .tant-im.vid img{width:100%;height:100%;object-fit:cover}
+.tant-im.vid i{left:22%!important;top:74%!important}
 .tant-im.vid i{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(250,246,241,.92);color:var(--teja);font-style:normal;font-size:1.3rem;display:flex;align-items:center;justify-content:center;padding-left:4px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+details.more.cv{margin-top:18px}
+details.more.cv>summary{border:1.5px solid var(--terra);border-radius:999px;padding:12px 22px;background:#FFF8F1;box-shadow:0 6px 18px rgba(74,52,40,.08);transition:background .3s,transform .3s}
+details.more.cv>summary:hover{background:#F6E6D8;transform:translateY(-2px)}
+details.more.cv>summary span{display:flex;flex-direction:column;font-family:"Lora",serif;font-size:1.05rem;font-weight:500;color:var(--teja);line-height:1.25}
+details.more.cv>summary small{font-family:"Montserrat",sans-serif;font-size:.72rem;font-weight:500;color:var(--salvia)}
+details.more.cv>summary::after{font-size:1.5rem}
+details.more.cv[open]>summary small{display:none}
 .tant-t{display:block;padding:12px 14px 14px;font-size:.78rem;line-height:1.5;color:var(--salvia)}
 .tant-t b{display:block;font-family:"Lora",serif;font-weight:500;font-size:1rem;color:var(--text)}
-@media (max-width:520px){.tant-g{grid-template-columns:1fr}}
+@media (max-width:520px){.tant-g{gap:10px}.tant-b .tant{font-size:.88rem;margin:18px 0 8px}.tant-im.vid i{width:40px;height:40px;margin:-20px 0 0 -20px;font-size:1rem}}
 .vbox{position:fixed;inset:0;z-index:101;background:rgba(30,20,15,.92);display:none;align-items:center;justify-content:center;padding:64px 16px 24px}
 .vbox.abierto{display:flex}
 .vbox .vfr{width:min(100%,960px);aspect-ratio:16/9;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#000}
@@ -599,7 +608,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <p>Me considero una eterna aprendiz que elige reconocerse y evolucionar a través de las experiencias y los vínculos. Camino movida por la curiosidad, entendiendo el crecimiento personal como un proceso vivo y constante.</p>
         <p>Desde 2005 acompaño, de forma individual y grupal, a personas que desean conocerse íntima y profundamente. Te ofrezco un lugar de confianza donde cuidar tu salud sexual e integral y construir una nueva manera de relacionarte contigo y con los demás: desde la autenticidad, el autoconocimiento y el permiso para vivir con placer.</p>
         <p>En lo profesional, pongo mi voz y mi experiencia al servicio de las personas, como educadora sexual, terapeuta y promotora de igualdad de género.</p>
-        <details class="more"><summary>Leer más</summary><div class="inner">
+        <details class="more cv"><summary><span>Mi experiencia<small>Pincha aquí para conocer mi formación y mi trayectoria</small></span></summary><div class="inner">
           <h3>Mi formación</h3>
           <p>He estudiado educación sexual (máster) y me he formado en tantra, coaching emocional y coaching en análisis transaccional —donde trabajé también con herramientas de PNL y de Gestalt—, canto para el parto y la sexualidad, conciencia corporal y meditación.</p>
           <p>Además, he creado <a href="img/cartel-trance-vital.jpg" class="ver-cartel" data-alt="Cartel de Trance Vital: danza libre, creatividad, 4 etapas vitales, sentidos, música DJ y entrega"><strong>Trance Vital</strong></a>: un trabajo que une los círculos, la meditación en movimiento (danza y arteterapia) y procesos terapéuticos como el recorrido por las etapas de la vida.</p>
@@ -619,16 +628,17 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
             <li><b>De 2005 a 2023</b> · Talleres y trabajos con grupos para diferentes centros holísticos y de bienestar de Tenerife y del resto de Canarias: suelo pélvico, sexualidad creativa, los sentidos, tantra, «La naturaleza del placer» y muchos más.</li>
             <li><b>2026</b> · Nace A tu verija.</li>
           </ul>
-          <h4 class="tant">Trabajos anteriores</h4>
           <div class="tant-g">
-            <button type="button" class="tant-c ver-talleres" aria-label="Ver los carteles de talleres anteriores">
+            <div class="tant-b"><h4 class="tant">Talleres ofrecidos</h4>
+            <button type="button" class="tant-c ver-talleres" aria-label="Ver los carteles de los talleres ofrecidos">
               <span class="tant-im pila"><img src="img/talleres/cartel-04.jpg" alt="" loading="lazy"><img src="img/talleres/cartel-02.jpg" alt="" loading="lazy"><img src="img/talleres/cartel-05.jpg" alt="" loading="lazy"></span>
-              <span class="tant-t"><b>Talleres anteriores</b>12 carteles · 2015–2017</span>
-            </button>
+                          </button>
+            </div>
+            <div class="tant-b"><h4 class="tant">«Sexosentido», la idea en vídeo</h4>
             <button type="button" class="tant-c ver-video" data-yt="KHljQT5fwDA" aria-label="Ver el vídeo de presentación de Sexosentido">
-              <span class="tant-im vid"><img src="https://img.youtube.com/vi/KHljQT5fwDA/maxresdefault.jpg" alt="" loading="lazy"><i aria-hidden="true">▶</i></span>
-              <span class="tant-t"><b>Presentación de «Sexosentido»</b>Vídeo · 2 min</span>
-            </button>
+              <span class="tant-im vid"><img src="img/sexosentido-portada.jpg" alt="Sayo en el vídeo de Sexosentido: educadora y terapeuta sexual" loading="lazy"><i aria-hidden="true">▶</i></span>
+                          </button>
+            </div>
           </div>
           <p class="quote" style="margin-top:10px">Todo eso lo pongo al servicio de algo muy sencillo: que te sientas en casa en tu propio cuerpo.</p>
         </div></details>
@@ -832,7 +842,7 @@ details.dq[open]>summary::after{transform:rotate(45deg)}
         <p class="fmsg" id="fmsg" role="status"></p>
       </form>
       <p class="zona">Sesiones a domicilio en Tenerife y online desde cualquier lugar.</p>
-      <div class="social">WhatsApp 627 052 334 · <a href="mailto:hola@atuverija.com">hola@atuverija.com</a></div>
+      <div class="social">Teléfono 627 052 334 · <a href="mailto:hola@atuverija.com">hola@atuverija.com</a></div>
       <div class="redes"><a href="https://www.instagram.com/sayodeleoncruz/" target="_blank" rel="noopener" aria-label="Instagram de Sayo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/sayo.deleoncruz/" target="_blank" rel="noopener" aria-label="Facebook de Sayo"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg><span>Facebook</span></a></div>
     </div>
   </div>
